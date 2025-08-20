@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Round Robin Scheduler</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/tsparticles@2.11.1/tsparticles.bundle.min.js"></script>
+</head>
+<body data-algo="RR">
+  <!-- Particle Background -->
+  <div id="tsparticles"></div>
+
+  <h2>Round Robin Scheduler</h2>
+
+  <form id="processForm">
+    <label>Quantum Time: </label>
+    <input type="number" id="quantum" required><br><br>
+
+    <div id="inputs"></div>
+    <button type="button" onclick="addProcess()">+ Add Process</button><br><br>
+    <button type="submit">Run Scheduler</button>
+  </form>
+
+  <div id="ganttChart"></div>
+  <div id="resultTable"></div>
+
+  <!-- Load your JS logic -->
+  <script src="script.js"></script>
+
+  <!-- Load particle config -->
+  <script>
+    tsParticles.load("tsparticles", {
+      background: {
+        color: "#f7f7f7"
+      },
+      particles: {
+        number: { value: 40 },
+        color: { value: "#2c3e50" },
+        shape: { type: "circle" },
+        opacity: { value: 0.3 },
+        size: { value: 3 },
+        move: {
+          enable: true,
+          speed: 0.5,
+          direction: "none",
+          outModes: { default: "bounce" }
+        }
+      },
+      interactivity: {
+        events: {
+          onHover: {
+            enable: true,
+            mode: "repulse"
+          }
+        }
+      },
+      fullScreen: { enable: false }
+    });
+  </script>
+</body>
+</html>

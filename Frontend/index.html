@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Process Scheduling Simulator</title>
+  <script src="https://cdn.jsdelivr.net/npm/tsparticles@2.11.1/tsparticles.bundle.min.js"></script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="tsparticles"></div>
+
+  <h1>Process Scheduling Simulator</h1>
+
+  <label>Number of Processes:</label>
+  <input type="number" id="numProcesses" /><br><br>
+
+  <label>Quantum Time (for Round Robin):</label>
+  <input type="number" id="quantumTime" /><br><br>
+
+  <label>Select Algorithm:</label>
+  <select id="algorithm">
+    <option value="FCFS">FCFS</option>
+    <option value="SJF">SJF</option>
+    <option value="RR">Round Robin</option>
+  </select><br><br>
+
+  <button onclick="goToNext()">Next</button>
+
+<script>
+  function goToNext() {
+    const algo = document.getElementById("algorithm").value;
+    if (algo === "FCFS") {
+      window.location.href = "fcfs.html";
+    } else if (algo === "SJF") {
+      window.location.href = "sjf.html";
+    } else if (algo === "RR") {
+      window.location.href = "rr.html";
+    }
+  }
+</script>
+
+<script src="script.js"></script>
+</body>
+</html>

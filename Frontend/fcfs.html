@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>FCFS Scheduler</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Particle.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/tsparticles@2.11.1/tsparticles.bundle.min.js"></script>
+</head>
+<body data-algo="FCFS">
+  <!-- Particle Background Container -->
+  <div id="tsparticles"></div>
+
+  <h2>FCFS Scheduler</h2>
+
+  <form id="processForm">
+    <div id="inputs"></div>
+    <button type="button" onclick="addProcess()">+ Add Process</button><br><br>
+    <button type="submit">Run Scheduler</button>
+  </form>
+
+  <div id="ganttChart"></div>
+  <div id="resultTable"></div>
+
+  <script src="script.js"></script>
+
+  <!-- Particle configuration script -->
+  <script>
+    tsParticles.load("tsparticles", {
+      background: {
+        color: "#000"
+      },
+      particles: {
+        number: {
+          value: 60,
+          density: {
+            enable: true,
+            area: 1000
+          }
+        },
+        color: {
+          value: "#ffffff"
+        },
+        shape: {
+          type: "circle"
+        },
+        opacity: {
+          value: 0.5
+        },
+        size: {
+          value: 2,
+          random: true
+        },
+        move: {
+          enable: true,
+          speed: 0.6,
+          direction: "none",
+          outModes: {
+            default: "bounce"
+          }
+        },
+        links: {
+          enable: true,
+          distance: 150,
+          color: "#ffffff",
+          opacity: 0.4,
+          width: 1
+        }
+      },
+      interactivity: {
+        events: {
+          onHover: {
+            enable: true,
+            mode: "grab"
+          }
+        },
+        modes: {
+          grab: {
+            distance: 140,
+            links: {
+              opacity: 0.7
+            }
+          }
+        }
+      },
+      fullScreen: {
+        enable: false
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+{
+    "gantt": [
+        {
+            "duration": 5,
+            "end": 6,
+            "pid": 1,
+            "start": 1
+        },
+        {
+            "duration": 4,
+            "end": 10,
+            "pid": 3,
+            "start": 6
+        },
+        {
+            "duration": 8,
+            "end": 18,
+            "pid": 2,
+            "start": 10
+        }
+    ],
+    "results": [
+        {
+            "arrival": 1,
+            "burst": 5,
+            "completion": 6,
+            "pid": 1,
+            "start": 1,
+            "turnaround": 5,
+            "waiting": 0
+        },
+        {
+            "arrival": 2,
+            "burst": 4,
+            "completion": 10,
+            "pid": 3,
+            "start": 6,
+            "turnaround": 8,
+            "waiting": 4
+        },
+        {
+            "arrival": 3,
+            "burst": 8,
+            "completion": 18,
+            "pid": 2,
+            "start": 10,
+            "turnaround": 15,
+            "waiting": 7
+        }
+    ]
+}
