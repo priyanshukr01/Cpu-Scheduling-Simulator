@@ -26,7 +26,16 @@ This project demonstrates a hybrid architecture combining the best of both world
 
 ## 📸 Screenshots
 
-> **Note**: Add screenshots of your application here to showcase the interface
+> **📝 Note**: Screenshots will be added soon to showcase the application interface. For now, you can run the application to see the interface in action.
+
+<!-- 
+**To add screenshots later:**
+1. Create a `screenshots/` folder in your project root
+2. Take screenshots of your application
+3. Save them as: `main-interface.png`, `gantt-chart.png`, `algorithm-selection.png`
+4. Uncomment the sections below
+-->
+
 
 <details>
 <summary>🖥️ Main Interface</summary>
@@ -48,6 +57,7 @@ This project demonstrates a hybrid architecture combining the best of both world
 ![Algorithm Selection](screenshots/algorithm-selection.png)
 
 </details>
+
 
 ## 📁 Project Structure
 
@@ -252,8 +262,8 @@ The ISC License is simple, permissive, and compatible with the MIT License.
 
 ## 👥 Authors & Contributors
 
-- **Main Developer**: [Your Name](https://github.com/YOUR_USERNAME)
-- **Contributors**: [List contributors here]
+- **Main Developer**: [Priyanshu Kumr](https://github.com/priyanshukr01)
+
 
 ## 🙏 Acknowledgments
 
