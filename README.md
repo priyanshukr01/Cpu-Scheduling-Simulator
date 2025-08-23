@@ -231,7 +231,7 @@ The simulator provides comprehensive output including:
 We welcome contributions! Here's how you can help:
 
 ### 🐛 Report Bugs
-- Use the [Issues](https://github.com/YOUR_USERNAME/process-scheduler/issues) tab
+- Use the [Issues](https://github.com/priyanshukr01/process-scheduler/issues) tab
 - Provide detailed reproduction steps
 - Include system information and error messages
 
@@ -274,11 +274,11 @@ The ISC License is simple, permissive, and compatible with the MIT License.
 
 ## 🌟 Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=YOUR_USERNAME/process-scheduler&type=Date)](https://star-history.com/#YOUR_USERNAME/process-scheduler&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=priyanshukr01/process-scheduler&type=Date)](https://star-history.com/#priyanshukr01/process-scheduler&Date)
 
 ## 📈 Project Statistics
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=radical)
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=priyanshukr01&show_icons=true&theme=radical)
 
 ## 🔗 Related Projects
 
